@@ -1,0 +1,21 @@
+
+/* base */
+@import url(./base/fonts.css);
+@import url(./base/reset.css);
+@import url(./base/vars.css);
+@import url(./base/globals.css);
+
+/* blocks */
+@import url(./blocks/burger.css);
+@import url(./blocks/footer.css);
+@import url(./blocks/header.css);
+@import url(./blocks/slider.css);
+@import url(./blocks/card.css);
+
+/* pages */
+@import url(./pages/home.css);
+@import url(./pages/landmark.css);
+@import url(./pages/profile.css);
+@import url(./pages/register.css);
+@import url(./pages/admin.css);
+@import url(./pages/login.css);
